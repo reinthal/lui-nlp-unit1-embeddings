@@ -13,6 +13,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "torch>=2.8.0",
     "pre-commit>=4.2.0",
     "commitizen>=3.27.0",
     "jupyter>=1.1.1",
